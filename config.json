@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "ahmadnassri/action-metadata",
+    "synced_tag": "v2.1.2",
+    "synced_commit": "c292173f9b88cf71f2dddff1fea0a3c524f5713d",
+    "archived": false
+  }
+}
